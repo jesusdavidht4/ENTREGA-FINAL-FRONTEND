@@ -3,25 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PINTURAS S&C</title>
+    <meta name="description" content="Pinturas S&amp;C: pinturas de alta durabilidad, cobertura y bajo olor. Tu mundo de colores en Turmero, Aragua.">
+    <meta name="keywords" content="pinturas, colores, pintura lavable, Turmero, Aragua">
+    <meta name="author" content="Jesús David Hernández">
+    <title>Pinturas S&amp;C | Tu mundo de colores</title>
     
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
+    <header id="inicio">
         <nav class="navbar">
-            <div class="logo"><h1>Pinturas S&C</h1></div>
+            <div class="logo"><p>Pinturas S&amp;C</p></div>
             <ul class="nav-links" id="navLinks">
-                <li><a href="#">Productos</a></li>
-                <li><a href="#">Colores</a></li>
-                <li><a href="#">Prompts SC</a></li>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
             </ul>
-            <button class="menu-toggle" id="menuToggle">☰</button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
         </nav>
         
         <div class="video-container">
@@ -35,12 +38,12 @@
     </header>
     
     <main> <!--TARJETA DE PROPIEDADES-->
-        <section class="cards-container">
+        <section class="cards-container" id="productos">
     
             <!-- Tarjeta 1: Durabilidad -->
             <article class="infocard">
                 <div class="card-image-wrapper">
-                    <img src="img/propiedad_durabilidad2.jpg" alt="Durabilidad" class="card-image">
+                    <img src="img/propiedad_durabilidad2.jpg" alt="Pintura de alta durabilidad" class="card-image">
                 </div>
                 <div class="card-content">
                     <h2>Durabilidad</h2>
@@ -66,26 +69,26 @@
             <!-- Tarjeta 3: Cobertura -->
             <article class="infocard">
                 <div class="card-image-wrapper">
-                    <img src="img/propiedad_cobertura.jpg" alt="Cobertura" class="card-image">
+                    <img src="img/propiedad_cobertura.jpg" alt="Pintura con buena cobertura" class="card-image">
                 </div>
                 <div class="card-content">
                     <h2>Cobertura</h2>
                     <div class="card-footer">
                     </div>
-                    <p></p>
+                    <p>Excelente poder de cubrimiento</p>
                 </div>
             </article>
 
             <!-- Tarjeta 4: Lavable -->
             <article class="infocard">
                 <div class="card-image-wrapper">
-                    <img src="img/propiedad_lavable.jpg" alt="Cobertura" class="card-image">
+                    <img src="img/propiedad_lavable.jpg" alt="Pintura lavable" class="card-image">
                 </div>
                 <div class="card-content">
                     <h2>Lavable</h2>
                     <div class="card-footer">
                     </div>
-                    <p></p>
+                    <p>Se limpia fácil sin perder el color</p>
                 </div>
             </article>
 
@@ -105,13 +108,13 @@
             <!-- Tarjeta 6: Bajo Olor -->
             <article class="infocard">
                 <div class="card-image-wrapper">
-                    <img src="img/propiedad_bajoolor.jpg" alt="Cobertura" class="card-image">
+                    <img src="img/propiedad_bajoolor.jpg" alt="Pintura de bajo olor" class="card-image">
                 </div>
                 <div class="card-content">
                     <h2>Bajo olor</h2>
                     <div class="card-footer">
                     </div>
-                    <p></p>
+                    <p>Ideal para ambientes cerrados</p>
                 </div>
             </article>
 
@@ -133,37 +136,27 @@
       <ul>
         <li><a href="#inicio">Inicio</a></li>
         <li><a href="#productos">Productos</a></li>
-        <li><a href="#propiedades">Propiedades</a></li>
-        <li><a href="#colores">Colores</a></li>
-        <li><a href="#promt">Promt</a></li>
+        <li><a href="#contacto">Contacto</a></li>
       </ul>
     </div>
 
     <!-- Columna 3: Contacto -->
-    <div class="footer-column contact">
+    <div class="footer-column contact" id="contacto">
       <h3 class="footer-title">Contacto</h3>
       <p>📍 Turmero - Edo. Aragua - Venezuela</p>
       <p>📞 +58 412-7760718</p>
-      <p>✉️ pinturass&c@gmail.com</p>
+      <p>✉️ pinturass&amp;c@gmail.com</p>
+    </div>
     </div>
 
 <!-- Contenedor del Mapa de Google 
 <div class="footer-map-container">
-    <iframe 
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125639.18897874147!2d-67.57386785582439!3d10.243456818184614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e802155c56a4ee5%3A0xb22e37eb965185f2!2sTurmero%2C%20Aragua%2C%20Venezuela!5e0!3m2!1ses!2sar!4v1791411912428!5m2!1ses!2sar" 
-        width="100%" 
-        height="150" 
-        style="border:0;" 
-        allowfullscreen="" 
-        loading="lazy" 
-        referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
-</div>
+    <iframe ...></iframe>
 </div> -->
 
 <!-- Barra de Créditos / Legal -->
   <div class="footer-bottom">
-    <p>&copy; 2026 MiSitioWeb. Todos los derechos reservados.</p>
+    <p>&copy; 2026 Pinturas S&amp;C. Todos los derechos reservados.</p>
     <div class="legal-links">
       <a href="#privacidad">Política de Privacidad</a> | 
       <a href="#terminos">Términos de Servicio</a>
@@ -171,6 +164,6 @@
   </div>
 </footer>
 
-
+    <script src="script.js"></script>
 </body>
 </html>
