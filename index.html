@@ -24,6 +24,9 @@
                 <li><a href="#productos">Productos</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
+            <button class="btn-carrito" id="btnCarrito" aria-label="Abrir carrito">
+                🛒 <span id="contadorCarrito">0</span>
+            </button>
             <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
         </nav>
         
@@ -92,18 +95,18 @@
                 </div>
             </article>
 
-            <!-- Tarjeta 5: Antihongo 
+             <!--Tarjeta 5: Antihongo -->
             <article class="infocard">
                 <div class="card-image-wrapper">
                     <img src="img/propiedad_antihongo.jpg" alt="Cobertura" class="card-image">
                 </div>
                 <div class="card-content">
-                    <h2>Antihongo</h2>
+                    <h2>Fungicida</h2>
                     <div class="card-footer">
                     </div>
-                    <p></p>
+                    <p>Evita la proliferación de hongos</p>
                 </div>
-            </article> -->
+            </article>
 
             <!-- Tarjeta 6: Bajo Olor -->
             <article class="infocard">
@@ -125,6 +128,63 @@
             <h2>Nuestros productos</h2>
             <p class="mensaje-productos" id="mensajeProductos" role="status">Cargando productos...</p>
             <div class="productos-lista" id="listaProductos"></div>
+        </section>
+
+        <!-- RESEÑAS (Grid) -->
+        <section class="resenas" id="resenas">
+            <h2>Reseñas</h2>
+            <p class="nota-resenas">Reseñas de ejemplo con fines ilustrativos.</p>
+            <div class="resenas-lista">
+                <article class="resena">
+                    <p class="resena-estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                    <p>Muy buena cobertura: con pocas manos quedó parejo. Ideal para renovar toda la casa.</p>
+                    <p class="resena-autor">Cliente de ejemplo 1</p>
+                </article>
+                <article class="resena">
+                    <p class="resena-estrellas" aria-label="4 de 5 estrellas">★★★★☆</p>
+                    <p>Se limpia fácil y el color se mantiene.</p>
+                    <p class="resena-autor">Cliente de ejemplo 2</p>
+                </article>
+                <article class="resena">
+                    <p class="resena-estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                    <p>Casi no tiene olor, pude pintar con las ventanas cerradas.</p>
+                    <p class="resena-autor">Cliente de ejemplo 3</p>
+                </article>
+                <article class="resena">
+                    <p class="resena-estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                    <p>Después de un año sigue como el primer día.</p>
+                    <p class="resena-autor">Cliente de ejemplo 4</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="contacto" id="contacto">
+            <div class="contacto-contenedor">
+                <div class="contacto-texto">
+                    <h2>Contacto</h2>
+                    <p>¿Tenés dudas sobre nuestros productos? Dejanos tu mensaje y te respondemos.</p>
+                </div>
+                <form class="contacto-form" id="formContacto" action="https://formspree.io/f/TU_ID_AQUI" method="POST" novalidate>
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" autocomplete="name" required aria-describedby="errorNombre">
+                        <span class="error" id="errorNombre" role="alert"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="errorEmail">
+                        <span class="error" id="errorEmail" role="alert"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required aria-describedby="errorMensaje"></textarea>
+                        <span class="error" id="errorMensaje" role="alert"></span>
+                    </div>
+                    <button type="submit" class="btn-agregar">Enviar mensaje</button>
+                    <p class="mensaje-formulario" id="mensajeFormulario" role="status"></p>
+                </form>
+            </div>
         </section>
     </main>
 
@@ -148,7 +208,7 @@
     </div>
 
     <!-- Columna 3: Contacto -->
-    <div class="footer-column contact" id="contacto">
+    <div class="footer-column contact">
       <h3 class="footer-title">Contacto</h3>
       <p>📍 Turmero - Edo. Aragua - Venezuela</p>
       <p>📞 +58 412-7760718</p>
@@ -170,6 +230,25 @@
     </div>
   </div>
 </footer>
+
+    <!-- CARRITO DE COMPRAS -->
+    <div class="carrito-fondo" id="carritoFondo"></div>
+    <aside class="carrito" id="carrito" aria-label="Carrito de compras">
+        <div class="carrito-encabezado">
+            <h2>Tu carrito</h2>
+            <button class="btn-cerrar" id="cerrarCarrito" aria-label="Cerrar carrito">✕</button>
+        </div>
+        <p class="carrito-vacio" id="carritoVacio">Tu carrito está vacío.</p>
+        <div class="carrito-items" id="carritoItems"></div>
+        <div class="carrito-pie">
+            <p class="carrito-total">Total: <span id="carritoTotal">US$ 0.00</span></p>
+            <div class="carrito-botones">
+                <button class="btn-secundario" id="btnVaciar">Vaciar</button>
+                <button class="btn-agregar" id="btnComprar">Finalizar compra</button>
+            </div>
+            <p class="mensaje-compra" id="mensajeCompra" role="status"></p>
+        </div>
+    </aside>
 
     <script src="script.js"></script>
 </body>
