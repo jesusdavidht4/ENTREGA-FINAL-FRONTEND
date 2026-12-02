@@ -3,7 +3,8 @@ const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
 menuToggle.addEventListener("click", function () {
-    navLinks.classList.toggle("active");
+    let abierto = navLinks.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", abierto);
 });
 
 // Cerrar el menú al hacer click en un enlace
@@ -12,6 +13,7 @@ const enlaces = document.querySelectorAll(".nav-links a");
 enlaces.forEach(function (enlace) {
     enlace.addEventListener("click", function () {
         navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
     });
 });
 

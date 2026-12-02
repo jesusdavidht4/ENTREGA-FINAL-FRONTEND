@@ -7,6 +7,8 @@
 /*NAVBAR*/
 
 .navbar {
+  position: relative;
+  z-index: 1000;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -78,7 +80,7 @@
     flex-direction: column;
     width: 100%;
     position: absolute;
-    top: 60px;
+    top: 100%;
     left: 0;
     background-color: #d1d6d2;
     padding: 1rem;
@@ -751,5 +753,44 @@
   .contacto-form .btn-agregar,
   .contacto-form .mensaje-formulario {
     grid-column: 1 / -1;
+  }
+}
+
+/* TEXTOS LEGALES */
+
+.legal {
+  padding: 3rem 2rem;
+  background-color: #f7f7f7;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 100%;
+}
+
+.legal article {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.legal h2 {
+  font-size: 1.1rem;
+  color: rgba(26, 6, 95, 0.919);
+  margin-bottom: 0.5rem;
+}
+
+.legal p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #555555;
+}
+
+@media (min-width: 900px) {
+  .legal {
+    grid-template-columns: 1fr 1fr;
+    padding: 3rem calc((100% - 1100px) / 2);
+  }
+
+  .legal article {
+    margin: 0;
   }
 }

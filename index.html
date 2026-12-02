@@ -6,6 +6,9 @@
     <meta name="description" content="Pinturas S&amp;C: pinturas de alta durabilidad, cobertura y bajo olor. Tu mundo de colores en Turmero, Aragua.">
     <meta name="keywords" content="pinturas, colores, pintura lavable, Turmero, Aragua">
     <meta name="author" content="Jesús David Hernández">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Pinturas S&amp;C | Tu mundo de colores">
+    <meta property="og:description" content="Pinturas de alta durabilidad, cobertura y bajo olor. Comprá online en Pinturas S&amp;C.">
     <title>Pinturas S&amp;C | Tu mundo de colores</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,11 +30,11 @@
             <button class="btn-carrito" id="btnCarrito" aria-label="Abrir carrito">
                 🛒 <span id="contadorCarrito">0</span>
             </button>
-            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">☰</button>
         </nav>
         
         <div class="video-container">
-            <video autoplay loop muted playsinline class="bg-video">
+            <video autoplay loop muted playsinline aria-hidden="true" class="bg-video">
                 <source src="img/NAVVID.mp4" type="video/mp4">
             </video>
             <div class="video-overlay">
@@ -186,7 +189,7 @@
                 </form>
             </div>
         </section>
-    </main>
+
 
     <footer class="main-footer">
     <div class="footer-container">
